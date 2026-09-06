@@ -15,7 +15,9 @@ C           condensatore
 simulazioni
 -------------------------------------------------------
 .op -> DC operating point
-.tran | tempo_finale -> transitorio
+.dc | sorgente | valore_iniz | valore_fin |incremento
+.ac | tipo_sweep | punti | freq_iniz | freq_fin  -> linearizza il circuito intorno punto DC, piccolo segnale, lin/dec/oct
+.tran | tempo_finale -> transitorio, risolve eq diff
 .tran | tempo_stampa | tempo_finale [tempo_inizio [passo_massimo]] [opzioni]    -> transitorio direttiva completa
 
 -------------------------------------------------------
